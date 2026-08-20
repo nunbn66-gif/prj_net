@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NsbmLesson01/NsbmLesson01.csproj" />
+  <Project Path="NsbmLessonMVC/NsbmLessonMVC.csproj" />
+</Solution>
